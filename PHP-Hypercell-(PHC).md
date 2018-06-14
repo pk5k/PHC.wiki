@@ -84,7 +84,7 @@ Ein neuer Cellspace lässt sich erstellen, indem man folgenden hcdk Befehl in ei
 
 Dabei wird die cellspace.ini mit ihrer Standardkonfiguration angelegt und das Quell- (src/) sowie Zielverzeichnis (build/) erstellt. Alle enthaltenen Hypercells können nach dem Einbinden in eine Anwendung über den Namensraum *rootNamespace* angesprochen werden.
 
-![created-cellspace](https://ibb.co/cVPG2y)
+![created-cellspace](https://image.ibb.co/bDFdFJ/cellspace_created.png)
 
 ### Kompilieren
 
@@ -157,7 +157,7 @@ Eine neue (leere) Hypercell lässt sich zu einem Cellspace hinzufügen, indem ma
 		
 Dabei steht `rootNamespace.mySubPackage.MyCell` für den HCFQN der neuen Komponente anhand welcher das hcdk die Ordnerstruktur anlegen wird. 
 
-![created-hc](https://ibb.co/fhMw2y)
+![created-hc](https://image.ibb.co/eKC3hy/hc_created_fold.png)
 
 ## Assembly
 
@@ -181,7 +181,7 @@ Dem Befehl `hcdk add HCFQN` können zusätzlich Assemblies angegeben werden, die
 
 In diesem Fall fügt das hcdk die Assemblies *config.ini* sowie *controller.php* in das Verzeichnis der Hypercell *rootNamespace.mySubPackage.MyCell* ein. Je nach Assembly-Typ befüllt das hcdk die Datei mit dem passenden Grundgerüst. Ein nachträgliches hinzufügen von Assemblies ist noch nicht über die Kommandozeile möglich.
 
-![hypercell-assemblies](https://ibb.co/n4n3hy)
+![hypercell-assemblies](https://image.ibb.co/cQ5pNy/hc_created.png)
 
 ### Besondere Eigenschaften
 
@@ -211,7 +211,6 @@ Folgende Platzhalter stehen zur Verfügung
 | arg | 0-n | Innerhalb der Methode in welchem der Platzhalter agiert kann hiermit ein Index der übergebenen Funktionsvariablen verwendet werden, durch deren Wert der Platzhalter ersetzt werden soll. | `{{arg:0}}` |
 | local | *Variablenname* | Wert einer lokalen Variable, welche in dieser Methode existiert und gültig ist. | `{{local:var}}` |
 
-<span id="template-section-anchor"/>
 #### Sections
 
 Als Section wird ein Bereich innerhalb der Baugruppe bezeichnet, welcher eine anhand des Quelltyps zu erzeugende Methode beschreibt. Eine Section beginnt mit dem Section-Header und endet entweder am Dateiende oder der nächsten Section. Zwischen den Section-Headern steht der Section-Body, wessen Inhalt abhängig vom Quelltyp ist. Der Section-Header ist wie folgt aufgebaut
